@@ -95,7 +95,7 @@ Függőségek:
 `application.properties`
 
 ```conf
-spring.datasource.url=jdbc:postgresql://localhost:5432/trainings-postgres
+spring.datasource.url=jdbc:postgresql://localhost:5432/trainings
 spring.datasource.username=trainings
 spring.datasource.password=trainings
 
