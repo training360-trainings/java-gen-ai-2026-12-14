@@ -1,0 +1,7 @@
+### Kérdés feltevése a Chat Client API-n keresztül
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{
+  "question": "Mi a különbség a Java record és a hagyományos osztály között?"
+}
