@@ -124,6 +124,11 @@ Melyik oktatás szól a Spring AI-ról?
 
 ## Tool létrehozása
 
+- Cél:
+
+- Saját rendszerből származó élő adatokat szeretnénk használni
+- Jelen esetben: képzések indulásának az időpontja
+
 ```
 Hozz létre egy service-t egy metódussal, mely a képzés kódja alapján visszaad egy random dátumot, hogy mikor lesz legközelebb, és loggolja a hívást!
 ```
@@ -142,6 +147,22 @@ spring.ai.openai.chat.reasoning-effort=none
 
 ## MCP server létrehozása
 
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction)
+- Client - server model
+- Host: amely hívja az MCP servereket
+- JSON-RPC 2.0-ra épül
+- Transport
+  - Stdio
+  - SSE (deprecated)
+  - Streamable HTTP (leváltotta az SSE-t), JSON-RPC 2.0, HTTP POST, optional Server-Sent Events (SSE) streams for server-to-client communication
+
+Miben más, mint a REST?
+
+- Stateful (context)
+- Kétirányú
+
+- Olyan MCP szerver implementálása, amely kód alapján visszaadja az induló tanfolyamokat
+
 ```
 Hozz létre a SchedulingService-t használó MCP servert!
 ```
@@ -149,6 +170,8 @@ Hozz létre a SchedulingService-t használó MCP servert!
 ```
 mcp add --transport http java-schedulings http://localhost:8081/mcp
 ```
+
+## Claude CLI integráció
 
 ```
 /mcp
