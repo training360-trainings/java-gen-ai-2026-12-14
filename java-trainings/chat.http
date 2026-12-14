@@ -5,3 +5,12 @@ Content-Type: application/json
 {
   "question": "Melyik oktatás szól a Spring AI-ról?"
 }
+
+
+### Tool hívás: mikor lesz legközelebb a képzés?
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{
+  "question": "Mikor lesz legközelebb a JAVA-SPRINGAI képzés?"
+}
