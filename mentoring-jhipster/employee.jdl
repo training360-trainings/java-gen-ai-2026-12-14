@@ -1,0 +1,14 @@
+entity Employee {
+	name String
+	salary Long
+}
+
+entity Address {
+	city String
+}
+
+relationship OneToMany {
+	Employee to Address{employee}
+}
+
+dto Employee, Address with mapstruct

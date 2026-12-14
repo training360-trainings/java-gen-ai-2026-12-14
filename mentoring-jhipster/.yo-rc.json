@@ -1,0 +1,38 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "mentoring",
+    "buildTool": "maven",
+    "cacheProvider": "no",
+    "clientFramework": "no",
+    "clientTestFrameworks": null,
+    "clientTheme": null,
+    "creationTimestamp": 1796056208363,
+    "databaseType": "sql",
+    "defaultCommand": "app",
+    "devDatabaseType": "postgresql",
+    "enableHibernateCache": null,
+    "enableTranslation": false,
+    "entities": ["Employee", "Address"],
+    "feignClient": null,
+    "jhipsterVersion": "9.4.0",
+    "jwtSecretKey": "YTM2NzQ3OTA1MmRkMDk1ODJjMGYzMWViMzc1MTk0YmE4YTQ5NGJmYjkyZjE4YTkwNjQyYTk5ZGMxNDkwYzlmMDg4YTMyNzFhODEzNzA0MjJmM2MzNTExYjMzNjhiNzhlNTEzMjk5ZmFhYjdiMWZmMTRjMmI1OGI0Y2E2NTg0NTM=",
+    "lastLiquibaseTimestamp": 1797186042000,
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "en",
+    "packageName": "mentoring",
+    "prodDatabaseType": "postgresql",
+    "promptValues": {
+      "nativeLanguage": "en"
+    },
+    "reactive": false,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "skipClient": true,
+    "syncUserWithIdp": null,
+    "testFrameworks": ["cucumber"],
+    "withAdminUi": null
+  }
+}

@@ -1,0 +1,103 @@
+### Hire an employee
+POST http://localhost:8080/api/employees
+Content-Type: application/json
+
+{
+  "name": "John Doe"
+}
+
+### Hire another employee
+POST http://localhost:8080/api/employees
+Content-Type: application/json
+
+{
+  "name": "Jane Doe"
+}
+
+### Hire an employee with invalid name (400)
+POST http://localhost:8080/api/employees
+Content-Type: application/json
+
+{
+  "name": ""
+}
+
+### List all employees
+GET http://localhost:8080/api/employees
+
+### Get one employee
+GET http://localhost:8080/api/employees/1
+
+### Get a non-existing employee (404)
+GET http://localhost:8080/api/employees/999
+
+### Announce a course
+POST http://localhost:8080/api/courses
+Content-Type: application/json
+
+{
+  "code": "JAVA-01",
+  "title": "Java basics",
+  "maxParticipants": 1
+}
+
+### Announce a course with too short code (400)
+POST http://localhost:8080/api/courses
+Content-Type: application/json
+
+{
+  "code": "J",
+  "title": "Java basics",
+  "maxParticipants": 10
+}
+
+### Announce a course with an already used code (409)
+POST http://localhost:8080/api/courses
+Content-Type: application/json
+
+{
+  "code": "JAVA-01",
+  "title": "Java advanced",
+  "maxParticipants": 10
+}
+
+### List all courses
+GET http://localhost:8080/api/courses
+
+### Get one course with its enrollments
+GET http://localhost:8080/api/courses/JAVA-01
+
+### Get a non-existing course (404)
+GET http://localhost:8080/api/courses/XX-99
+
+### Enroll an employee to a course
+POST http://localhost:8080/api/courses/JAVA-01/enrollments
+Content-Type: application/json
+
+{
+  "employeeId": 1
+}
+
+### Enroll the same employee again (409)
+POST http://localhost:8080/api/courses/JAVA-01/enrollments
+Content-Type: application/json
+
+{
+  "employeeId": 1
+}
+
+### Enroll to a full course (409)
+POST http://localhost:8080/api/courses/JAVA-01/enrollments
+Content-Type: application/json
+
+{
+  "employeeId": 2
+}
+
+### Enroll a non-existing employee (422)
+POST http://localhost:8080/api/courses/JAVA-01/enrollments
+Content-Type: application/json
+
+{
+  "employeeId": 999
+}
