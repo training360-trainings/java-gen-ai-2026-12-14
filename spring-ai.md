@@ -186,3 +186,25 @@ claude mcp remove java-schedulings
 ```
 A TrainingScheduleService tool helyett a http://localhost:8081/mcp-n lévő mcp servert használd!
 ```
+
+## Spring AI Agent
+
+```
+Hozz létre egy Spring AI Agent Agent bean-t, mely kap egy String-et, és megállapítja, hogy szerepel-e benne megrendeléssel kapcsolatos kérdés, és a megrendelés számát is kiolvassa.
+```
+
+```
+Kösd be a ChatControllerbe, és naplózd ki a hívás eredményét, másra nem kell felhasználni!
+```
+
+```
+Mikor lesz a következő Spring AI-ról szóló képzés? Ugyanis van egy 202600001 számú megrendelésem.
+```
+
+```
+Mi a 202600001 számú megrendelésem státusza?
+```
+
+## Subagents
+
+https://github.com/danvega/vegacon-program-committee/blob/main/src/main/java/dev/danvega/committee/ProgramCommittee.java
